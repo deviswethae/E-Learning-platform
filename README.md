@@ -71,44 +71,43 @@ The application will be accessible at `http://localhost:3000`.
 >>>>>>> c9ff1640880fd9cd5cd395532621ef9c33d089eb
 
 # Home Page
-<img width="1952" height="1014" alt="image" src="https://github.com/user-attachments/assets/71786c0c-5479-4b27-b724-5c783b7b5064" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/ca5832df-0511-4869-90a7-b0e162ea2612" />
+
 
 # Signup Page
-<img width="1952" height="971" alt="image" src="https://github.com/user-attachments/assets/f2b4da1c-99b8-479e-97b4-fd2814807372" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/2899d75e-8248-4258-aa55-8e8d60f14ddc" />
+
 
 
 # Login Page
-<img width="1957" height="1169" alt="image" src="https://github.com/user-attachments/assets/0db29fee-0400-4fee-a00d-49d0263a89c7" />
+<img width="979" height="519" alt="image" src="https://github.com/user-attachments/assets/f97b1c73-8ea5-4500-96d4-120a95a0674d" />
+
 
 # Admin Dashboard
-<img width="1797" height="1024" alt="image" src="https://github.com/user-attachments/assets/208aaf47-a568-45c9-8e80-5009ecd6d8e0" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/93809107-b169-4125-830c-bea429fe2952" />
+
 
 # Teacher Dashboard
-<img width="1952" height="1099" alt="image" src="https://github.com/user-attachments/assets/2b144d40-6d26-464f-a8a9-17ccc17b18e8" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/de4d937b-1ab8-4464-b73b-acf6de621592" />
+
 
 # Student Dashboard
-<img width="1952" height="1099" alt="image" src="https://github.com/user-attachments/assets/c0813252-a4b2-4d05-bd4f-3c8ab25ec3f0" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/922922f0-ffd2-4305-955f-d0e345ce9a6d" />
+
 
 # Add Course
-<img width="1952" height="1099" alt="image" src="https://github.com/user-attachments/assets/eb3c00d0-368f-443d-9900-90371c0c76fa" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/832f4d2e-dd0d-442a-b865-4ae974ae762c" />
 
 # Couse Discription
-<img width="1980" height="1137" alt="image" src="https://github.com/user-attachments/assets/2674f9db-350e-4723-b6ca-912dd6286abe" />
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/00cdf080-d509-4872-89e2-9d4e5596c257" />
+
 
 # List Of Course Videos
-<img width="1980" height="1034" alt="image" src="https://github.com/user-attachments/assets/d9ff84bc-d68e-433a-8366-a7d5bd12ee61" />
+<img width="931" height="545" alt="image" src="https://github.com/user-attachments/assets/6f5ceb33-0964-4b0b-948a-901a273b052d" />
 
-# Quiz Page
-<img width="1952" height="1120" alt="image" src="https://github.com/user-attachments/assets/77a7ab35-7316-499e-b015-2e83e7fda524" />
+# Video Playing page
+<img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/5fa7d808-e606-4bea-8633-c65a1eb889c9" />
 
-# Certificate Download Page
-<img width="1952" height="1092" alt="image" src="https://github.com/user-attachments/assets/3055a265-e79a-4e3e-9cd4-145f7caebed8" />
-
-# Course Page
-<img width="1265" height="677" alt="image" src="https://github.com/user-attachments/assets/6bbb25f2-3796-4e81-8ec9-47a4f9e5f009" />
-
-# Chat Page
-<img width="1329" height="700" alt="image" src="https://github.com/user-attachments/assets/82819601-828a-46bd-8606-d23ef19cc0ea" />
 
 
 
