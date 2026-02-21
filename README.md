@@ -66,9 +66,8 @@ node index.js
 
 The application will be accessible at `http://localhost:3000`.
 
-=======
-# e-learning
->>>>>>> c9ff1640880fd9cd5cd395532621ef9c33d089eb
+# Screen Shots
+
 
 # Home Page
 <img width="979" height="552" alt="image" src="https://github.com/user-attachments/assets/ca5832df-0511-4869-90a7-b0e162ea2612" />
